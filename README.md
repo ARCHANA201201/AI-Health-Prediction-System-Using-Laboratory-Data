@@ -132,6 +132,14 @@ The app will open automatically at `http://localhost:8501`.
 - **Output:** Disease classification label (e.g., Fit, Diabetes, Anaemia, etc.)
 - The model file (`health_prediction_model.pkl`) and label encoder (`label_encoder.pkl`) are pre-trained and bundled with the repository.
 
+### 📊 Dataset
+
+The model was trained on the **Diagnostic Pathology Test Results** dataset from Kaggle:
+
+🔗 [Diagnostic Pathology Test Results — Kaggle](https://www.kaggle.com/datasets/pareshbadnore/diagnostic-pathology-test-results)
+
+Credit: Paresh Badnore (dataset author).
+
 ---
 
 ## ⚕️ Disclaimer
