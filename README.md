@@ -157,7 +157,10 @@ Credit: Paresh Badnore (dataset author).
 - **Language** — Python 3.10+
 
 ---
+## 🔗 Live Demo
 
+Try it instantly, no setup required:
+👉 **https://ai-health-prediction-system-using-laboratory-data-vhqnsdigsarx.streamlit.app/**
 ## 📄 License
 
 MIT License — free to use, modify, and distribute with attribution.
