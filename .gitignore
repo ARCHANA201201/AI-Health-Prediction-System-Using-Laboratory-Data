@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# SQLite database (optional — remove line below if you want to commit seed data)
+health.db
+
+# OS
+.DS_Store
+Thumbs.db
